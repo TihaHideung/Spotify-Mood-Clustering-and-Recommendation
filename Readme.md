@@ -1,10 +1,10 @@
 # Spotify Mood Clustering and Recommendation
 
-A machine learning project that clusters Spotify songs based on their audio features and generates mood based music recommendations using the K-Means clustering algorithm.
+A machine learning project that clusters Spotify songs based on their audio features and generates mood-based music recommendations using the K-Means clustering algorithm.
 
 ## Overview
 
-This project aims to classify songs into mood clusters using Spotify audio features and recommend songs that best match the selected mood. The clustering process is evaluated using multiple clustering metrics and validated with the MuSe (Music Sentiment) dataset. :contentReference[oaicite:0]{index=0} :contentReference[oaicite:1]{index=1}
+This project aims to classify songs into mood clusters using Spotify audio features and recommend songs that best match the selected mood. The clustering process is evaluated using multiple clustering metrics and validated with the MuSe (Music Sentiment) dataset.
 
 ## Features
 
@@ -21,13 +21,13 @@ This project aims to classify songs into mood clusters using Spotify audio featu
 
 This project uses two public datasets:
 
-1. **Spotify Tracks Dataset**
-   - Source: Kaggle
-   - Contains Spotify song metadata and audio features.
+### Spotify Tracks Dataset
+- Source: Kaggle
+- Contains Spotify song metadata and audio features.
 
-2. **MuSe (Music Sentiment) Dataset**
-   - Source: Zenodo
-   - Used to validate the generated mood clusters. :contentReference[oaicite:2]{index=2}
+### MuSe (Music Sentiment) Dataset
+- Source: Zenodo
+- Used to validate the generated mood clusters.
 
 ## Technologies
 
@@ -50,7 +50,7 @@ This project uses two public datasets:
   - Davies-Bouldin Index
   - Calinski-Harabasz Index
 - Mood validation using the MuSe dataset
-- Mood-based music recommendation :contentReference[oaicite:3]{index=3} :contentReference[oaicite:4]{index=4}
+- Mood-based music recommendation
 
 ## Results
 
@@ -59,12 +59,10 @@ The optimal number of clusters was determined using the Elbow Method and Silhoue
 - Happy
 - Sad
 
-The clustering performance achieved:
-
-| Metric                  |    Score |
-| ----------------------- | -------: |
-| Silhouette Score        |   0.4199 |
-| Davies-Bouldin Index    |   0.9830 |
+| Metric | Score |
+|--------|-------:|
+| Silhouette Score | 0.4199 |
+| Davies-Bouldin Index | 0.9830 |
 | Calinski-Harabasz Index | 92842.99 |
 
-The recommendation system generates songs closest to the centroid of the selected mood using Euclidean distance. :contentReference[oaicite:5]{index=5}
+The recommendation system generates songs closest to the centroid of the selected mood using Euclidean distance.
